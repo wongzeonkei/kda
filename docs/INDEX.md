@@ -17,6 +17,8 @@ Start with an observation from the current task. Follow one link, test its predi
 
 ## Read on demand
 
+For a Hygon DCU observation, the [Hygon index](../skills/hygon-optimization/references/INDEX.md) maps hardware questions and measured cases separately. Use `--backend hygon` to select it.
+
 From the KDA checkout, use Python 3.9+ or follow the links above. The lookup command reads the chosen index. It opens a guide only with `--read`.
 
 ```sh

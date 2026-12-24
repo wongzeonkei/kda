@@ -31,6 +31,7 @@ KDA checkout: `<local path to KDA>`. After establishing the baseline, use the [s
 
 Use these guides from the KDA checkout before writing the draft.
 
+- For Hygon tasks, consult the [Hygon skill](../skills/hygon-optimization/SKILL.md) after confirming the selected backend. Pick a case only when it helps decide the next test.
 - For performance work, follow [operator diagnosis and optimization](../docs/operator-optimization.md). Identify the accepted comparison baseline, the actual dispatch, and what the official timer measures. Record the six-layer screen in `docs/draft.md` and the first hypothesis, controls, decision, and stop condition in `docs/plan.md`. Validate correctness and use same-condition full-call A/B at the agreed cadence for promotion.
 - For a new backend or a compatibility issue, follow the [operator porting SOP](../docs/operator-porting.md). Establish a correct public call, exercise any fallback, and verify full-call timing and result export before ranking performance changes.
 

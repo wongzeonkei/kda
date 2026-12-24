@@ -10,6 +10,7 @@ This repository documents an early research prototype and remains under active d
 |---|---|
 | [Agent flow](docs/agent-flow.md) | Minimal end-to-end KDA workflow. |
 | [Optimization index](docs/INDEX.md) | Find one guide by symptom. Run `python scripts/kda_lookup.py` to list topics or `python scripts/kda_lookup.py cold-start --read` to read one. |
+| [Hygon optimization skill](skills/hygon-optimization/SKILL.md) | Use the [Hygon index](skills/hygon-optimization/references/INDEX.md) for DCU diagnostics and three BW1000 case studies. |
 | [Codex instructions](AGENTS.md) | Select references on demand and keep task evidence separate. |
 | [Operator diagnosis and optimization](docs/operator-optimization.md) | Six-layer bottleneck screening, experiment design, and candidate validation. |
 | [Operator porting SOP](docs/operator-porting.md) | Backend compatibility checks, correctness coverage, and benchmark bring-up. |
@@ -19,6 +20,18 @@ This repository documents an early research prototype and remains under active d
 | `CONTRIBUTING.md` | Contribution process and DCO sign-off requirements. |
 | `THIRD_PARTY_NOTICES.md` | Third-party component and license disclosures. |
 | `third_party_licenses/` | Verbatim upstream license files for distributed third-party components. |
+
+## Hygon quick start
+
+Work from the `hygon` branch. In a separate operator workspace, point the agent to this checkout's [starter prompt](prompts/basic-flow.md) and [Hygon skill](skills/hygon-optimization/SKILL.md). The skill also works as a standalone reference. Use the following commands from KDA to list the backend topics, resolve a path, or open one case.
+
+```sh
+python scripts/kda_lookup.py --backend hygon
+python scripts/kda_lookup.py --backend hygon resources
+python scripts/kda_lookup.py --backend hygon parallel-parallax --read
+```
+
+Other case topics are `chunk-gla` and `infllmv2-attention`. The common index remains the default when the backend option is omitted.
 
 ## Community Kernel Wishlist
 
