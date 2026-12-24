@@ -46,6 +46,8 @@ Rank the short list by possible full-call gain, evidence strength, experiment co
 
 For a hot kernel, verify whether the generated code already takes the hardware path suited to its math and data movement. Use the installed SDK and observed artifacts to confirm matrix, vector, reduction, or asynchronous transfer support. When a specialized path already runs, investigate its data supply, waits, duplicated work, and resource pressure. Instruction selection, layout, fusion, pipelining, and autotuning can each be the next step when the evidence supports them.
 
+Use the [optimization index](INDEX.md) to select a method for the strongest signal. Read a case only if its constraints or counterexamples could change the experiment.
+
 ## 3. Turn evidence into one experiment
 
 Record the screen and ranking in the task's `docs/draft.md`. Put the next experiment in `docs/plan.md`.

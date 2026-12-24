@@ -9,6 +9,8 @@ This repository documents an early research prototype and remains under active d
 | Path | Purpose |
 |---|---|
 | [Agent flow](docs/agent-flow.md) | Minimal end-to-end KDA workflow. |
+| [Optimization index](docs/INDEX.md) | Find one guide by symptom. Run `python scripts/kda_lookup.py` to list topics or `python scripts/kda_lookup.py cold-start --read` to read one. |
+| [Codex instructions](AGENTS.md) | Select references on demand and keep task evidence separate. |
 | [Operator diagnosis and optimization](docs/operator-optimization.md) | Six-layer bottleneck screening, experiment design, and candidate validation. |
 | [Operator porting SOP](docs/operator-porting.md) | Backend compatibility checks, correctness coverage, and benchmark bring-up. |
 | `prompts/README.md` | How to use prompt templates. |

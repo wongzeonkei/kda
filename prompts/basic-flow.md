@@ -27,6 +27,8 @@ You are working in a task implementation workspace. Your job is to produce the b
 
 ## Operator Tasks
 
+KDA checkout: `<local path to KDA>`. After establishing the baseline, use the [symptom index](../docs/INDEX.md) in that checkout. Read the relevant guide, then consult a matching backend skill only if needed. Record which observation motivated the lookup and what evidence would reject the proposed change. Keep unrelated cases closed.
+
 Use these guides from the KDA checkout before writing the draft.
 
 - For performance work, follow [operator diagnosis and optimization](../docs/operator-optimization.md). Identify the accepted comparison baseline, the actual dispatch, and what the official timer measures. Record the six-layer screen in `docs/draft.md` and the first hypothesis, controls, decision, and stop condition in `docs/plan.md`. Validate correctness and use same-condition full-call A/B at the agreed cadence for promotion.
